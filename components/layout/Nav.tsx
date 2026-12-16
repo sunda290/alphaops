@@ -3,7 +3,16 @@ import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export default function Nav({ variant = 'default' }: { variant?: string }) {
+export type HomeNav = {
+  links: [string, string][]
+  cta: string
+  ctaHref: string
+  switchLabel: string
+  switchHref: string
+  switchTitle: string
+}
+
+export default function Nav({ variant = 'default', home }: { variant?: string; home?: HomeNav }) {
   const [scrolled, setScrolled] = useState(false)
   useEffect(() => {
     const handler = () => setScrolled(window.scrollY > 40)
@@ -33,17 +42,22 @@ export default function Nav({ variant = 'default' }: { variant?: string }) {
           priority
         />
       </Link>
-      {variant === 'home' && (
-        <div className="nav-home-links" style={{ display: 'flex', gap: 36, marginLeft: 'auto', marginRight: 36 }}>
-          {[['#solucoes', 'Soluções'], ['#como-funciona', 'Como funciona'], ['#faq', 'FAQ']].map(([h, t]) => (
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+      {variant === 'home' && home && (
+        <div className="nav-home-links" style={{ display: 'flex', gap: 36, marginRight: 28 }}>
+          {home.links.map(([h, t]) => (
             <a key={h} href={h} style={{ fontFamily: 'var(--font-dala), sans-serif', fontWeight: 500, fontSize: 13, letterSpacing: '0.05em', textTransform: 'uppercase', color: '#A1A1AA' }}>{t}</a>
           ))}
         </div>
       )}
+      {variant === 'home' && home && (
+        <a href={home.switchHref} title={home.switchTitle} hrefLang={home.switchLabel === 'EN' ? 'en' : 'pt-BR'}
+          style={{ fontFamily: 'var(--font-dala), sans-serif', fontWeight: 600, fontSize: 12, letterSpacing: '0.08em', color: '#EDE9E0', border: '1px solid rgba(255,255,255,0.18)', borderRadius: 999, padding: '8px 12px', marginRight: 14 }}>
+          {home.switchLabel}
+        </a>
+      )}
       <Link
-        href={variant === 'home'
-          ? 'https://wa.me/13658833888?text=' + encodeURIComponent('Olá, André! Vim pelo site da AlphaOps e quero entender o que dá para automatizar no meu negócio.')
-          : 'https://cal.com/andre-oliveira-s290/diagnostico-estrategico'}
+        href={variant === 'home' && home ? home.ctaHref : 'https://cal.com/andre-oliveira-s290/diagnostico-estrategico'}
         style={variant === 'home' ? {
           fontFamily: 'var(--font-dala), sans-serif',
           fontWeight: 600, fontSize: 13,
@@ -56,8 +70,9 @@ export default function Nav({ variant = 'default' }: { variant?: string }) {
           color: '#000', background: '#c9a84c', padding: '10px 22px',
         }}
       >
-        {variant === 'home' ? 'Falar no WhatsApp' : 'Diagnóstico Gratuito'}
+        {variant === 'home' && home ? home.cta : 'Diagnóstico Gratuito'}
       </Link>
+      </div>
     </nav>
   )
 }
