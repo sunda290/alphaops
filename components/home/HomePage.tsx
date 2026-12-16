@@ -1,11 +1,8 @@
 import { Fragment } from 'react'
-import { Inter_Tight } from 'next/font/google'
 import Nav from '@/components/layout/Nav'
 import { NeuralCloud, DriftField } from '@/components/ui/NeuralCloud'
 import { STACK, type HomeCopy } from '@/content/home'
 import styles from '@/app/page.module.css'
-
-const interTight = Inter_Tight({ subsets: ['latin'], weight: ['300', '400', '500', '600'], variable: '--font-dala' })
 
 /** "linha 1\nlinha 2 *destaque*" → JSX com <br/> e <em> */
 function Rich({ text }: { text: string }) {
@@ -30,7 +27,7 @@ export default function HomePage({ c }: { c: HomeCopy }) {
   const wa = 'https://wa.me/13658833888?text=' + encodeURIComponent(c.whatsMsg)
 
   return (
-    <div className={`${interTight.variable} ${styles.dala}`}>
+    <div className={styles.dala}>
       <Nav variant="home" home={{ links: c.nav.links, cta: c.nav.cta, ctaHref: wa, switchLabel: c.nav.switchLabel, switchHref: c.nav.switchHref, switchTitle: c.nav.switchTitle }} />
 
       {/* HERO */}
