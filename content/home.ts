@@ -140,7 +140,7 @@ export const PT: HomeCopy = {
 export const EN: HomeCopy = {
   lang: 'en',
   whatsMsg: "Hi André! I found AlphaOps on your website and I'd like to see what we could automate in my business.",
-  calUrl: 'https://cal.com/andre-oliveira-s290/diagnostico-estrategico',
+  calUrl: 'https://cal.com/andre-oliveira-s290/strategic-assessment',
   nav: {
     links: [['#solucoes', 'Solutions'], ['#como-funciona', 'How it works'], ['#faq', 'FAQ']],
     cta: 'Chat on WhatsApp',
