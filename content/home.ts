@@ -32,7 +32,7 @@ export const PT: HomeCopy = {
     links: [['#solucoes', 'Soluções'], ['#como-funciona', 'Como funciona'], ['#faq', 'FAQ']],
     cta: 'Falar no WhatsApp',
     switchLabel: 'EN',
-    switchHref: '/en',
+    switchHref: '/en?lang=en',
     switchTitle: 'English version',
   },
   hero: {
@@ -132,7 +132,7 @@ export const PT: HomeCopy = {
   },
   footer: {
     about: 'Agentes de IA, automação e software sob medida para empresas que querem crescer sem caos. Atendimento 100% online, no Brasil e no Canadá.',
-    links: [['#solucoes', 'Soluções'], ['#como-funciona', 'Como funciona'], ['#faq', 'FAQ'], ['/hotelaria', 'Hotelaria'], ['/alphaops', 'Plataforma AlphaOps'], ['/en', 'English']],
+    links: [['#solucoes', 'Soluções'], ['#como-funciona', 'Como funciona'], ['#faq', 'FAQ'], ['/hotelaria', 'Hotelaria'], ['/alphaops', 'Plataforma AlphaOps'], ['/en?lang=en', 'English']],
     copy: '© 2026 AlphaOps · André Oliveira',
   },
 }
@@ -145,7 +145,7 @@ export const EN: HomeCopy = {
     links: [['#solucoes', 'Solutions'], ['#como-funciona', 'How it works'], ['#faq', 'FAQ']],
     cta: 'Chat on WhatsApp',
     switchLabel: 'PT',
-    switchHref: '/',
+    switchHref: '/?lang=pt',
     switchTitle: 'Versão em português',
   },
   hero: {
@@ -245,7 +245,7 @@ export const EN: HomeCopy = {
   },
   footer: {
     about: 'AI agents, automation and custom software for businesses that want to grow without chaos. 100% remote, serving Canada and Brazil.',
-    links: [['#solucoes', 'Solutions'], ['#como-funciona', 'How it works'], ['#faq', 'FAQ'], ['/', 'Português']],
+    links: [['#solucoes', 'Solutions'], ['#como-funciona', 'How it works'], ['#faq', 'FAQ'], ['/?lang=pt', 'Português']],
     copy: '© 2026 AlphaOps · André Oliveira',
   },
 }
