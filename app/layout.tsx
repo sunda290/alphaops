@@ -6,19 +6,19 @@ const GA_ID = 'G-R62RKJMNMB'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://alphaops.cloud'),
-  title: 'André Oliveira — Automação Operacional',
-  description: 'Sistemas sob medida que eliminam trabalho manual do seu negócio — usando IA e Full Stack — para que você pare de operar e comece a crescer.',
+  title: 'AlphaOps — Agentes de IA e Automação para Empresas',
+  description: 'Agentes de IA que atendem e vendem no WhatsApp 24/7, automação de processos e software sob medida para empresas que querem crescer sem caos.',
   openGraph: {
-    title:       'André Oliveira — Automação Operacional',
-    description: 'Sistemas sob medida que eliminam trabalho manual do seu negócio.',
+    title:       'AlphaOps — Agentes de IA e Automação para Empresas',
+    description: 'Agentes de IA no WhatsApp, automação de processos e software sob medida.',
     url:         'https://alphaops.cloud',
-    siteName:    'André Oliveira',
+    siteName:    'AlphaOps',
     images: [
       {
         url:    '/og-image.png',
         width:  1200,
         height: 630,
-        alt:    'André Oliveira — Automação Operacional',
+        alt:    'AlphaOps — Agentes de IA e Automação para Empresas',
       },
     ],
     locale: 'pt_BR',
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card:        'summary_large_image',
-    title:       'André Oliveira — Automação Operacional',
-    description: 'Sistemas sob medida que eliminam trabalho manual do seu negócio.',
+    title:       'AlphaOps — Agentes de IA e Automação para Empresas',
+    description: 'Agentes de IA no WhatsApp, automação de processos e software sob medida.',
     images:      ['/og-image.png'],
   },
   robots: {
