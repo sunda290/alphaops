@@ -196,6 +196,7 @@
 
 /* ── VISUAL DALA (ver refs/dna.md) — escopo só da home ── */
 .dala{
+  --font-dala:'Inter Tight';
   --black:#050507;--void:#050507;--dark:#050507;--card:rgba(255,255,255,0.03);
   --border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.12);
   --green:#5a9e42;--green-lt:#c9a84c;--green-br:#7bc85a;
