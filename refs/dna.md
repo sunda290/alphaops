@@ -44,3 +44,7 @@ Harmonia: fundo neutro escuro + **complementares violeta × amarelo** (split-com
 - Cérebro de triângulos = "inteligência que opera o negócio" (agentes de IA).
 - Violeta entra só como cor de ação; amarelo-ouro fica como a cor de marca.
 - Sai o visual militar condensado (Barlow Condensed caixa alta, grid verde). O tom militar fica no texto (Reconhecimento, Planejamento…), não no visual.
+
+## Ajuste 2026-12-16 — paleta AlphaOps
+O violeta da referência saiu. Ação (botões em pílula) = dourado `#c9a84c` (hover `#e0c06a`) com texto preto;
+acento secundário = verde `#7bc85a` / `#5a9e42`. Partículas: dourado, branco quente `#EDE9E0` e verdes.

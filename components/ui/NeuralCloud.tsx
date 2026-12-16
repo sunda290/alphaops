@@ -4,11 +4,11 @@ import { useEffect, useRef } from 'react'
 type P = { x: number; y: number; z: number; c: string; s: number; r: number }
 
 const COLORS = {
-  yellow: '#F5C518',
-  white: '#FFFFFF',
-  violet: '#A78BFA',
-  teal: '#2DD4BF',
-  magenta: '#E879F9',
+  gold: '#E0C06A',
+  white: '#EDE9E0',
+  green: '#7BC85A',
+  greenDark: '#5A9E42',
+  goldDark: '#C9A84C',
 }
 
 // Pseudo-aleatório determinístico, para o desenho ser igual em toda carga
@@ -58,10 +58,10 @@ function buildBrain(n: number): P[] {
     }
     const roll = rand()
     let c = COLORS.white
-    if (d > 0.95 && roll < 0.62) c = COLORS.yellow
-    else if (roll < 0.1) c = COLORS.violet
-    else if (roll < 0.16) c = COLORS.teal
-    else if (roll < 0.19) c = COLORS.magenta
+    if (d > 0.95 && roll < 0.62) c = COLORS.gold
+    else if (roll < 0.1) c = COLORS.green
+    else if (roll < 0.16) c = COLORS.greenDark
+    else if (roll < 0.19) c = COLORS.goldDark
     pts.push({ x, y: y + 0.12, z, c, s: 0.6 + rand() * 0.8, r: rand() * Math.PI * 2 })
   }
   return pts
@@ -76,7 +76,7 @@ function buildDrift(n: number) {
     r: rand() * Math.PI * 2,
     vr: (rand() - 0.5) * 0.004,
     vy: 0.00006 + rand() * 0.00012,
-    c: [COLORS.yellow, COLORS.teal, COLORS.violet, COLORS.white][Math.floor(rand() * 4)],
+    c: [COLORS.gold, COLORS.greenDark, COLORS.green, COLORS.white][Math.floor(rand() * 4)],
   }))
 }
 

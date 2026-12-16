@@ -48,7 +48,7 @@ export default function Nav({ variant = 'default' }: { variant?: string }) {
           fontFamily: 'var(--font-dala), sans-serif',
           fontWeight: 600, fontSize: 13,
           letterSpacing: '0.04em', textTransform: 'uppercase',
-          color: '#fff', background: '#7C4DFF', padding: '11px 22px', borderRadius: 999,
+          color: '#050507', background: '#c9a84c', padding: '11px 22px', borderRadius: 999,
         } : {
           fontFamily: 'Barlow Condensed, sans-serif',
           fontWeight: 700, fontSize: 13,
