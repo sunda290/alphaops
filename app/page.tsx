@@ -1,5 +1,9 @@
+import { Inter_Tight } from 'next/font/google'
 import Nav from '@/components/layout/Nav'
+import { NeuralCloud, DriftField } from '@/components/ui/NeuralCloud'
 import styles from './page.module.css'
+
+const interTight = Inter_Tight({ subsets: ['latin'], weight: ['300', '400', '500', '600'], variable: '--font-dala' })
 
 const WHATSAPP_URL =
   'https://wa.me/13658833888?text=' +
@@ -59,43 +63,42 @@ const FAQ = [
 
 export default function Home() {
   return (
-    <>
+    <div className={`${interTight.variable} ${styles.dala}`}>
       <Nav variant="home" />
 
       {/* HERO */}
-      <section className={styles.hero} id="hero">
-        <div className={styles.heroGrid} />
-        <div className="container">
-          <div className={styles.heroInner}>
-            <div className={styles.heroContent}>
-              <div className={styles.heroTag}>
-                <span className="mono">Agentes de IA · Automação · Software sob medida</span>
-              </div>
-              <h1 className={styles.heroH1}>
-                Sua empresa ainda<br />
-                roda no braço?
-                <em>Coloque a IA<br />para operar.</em>
-              </h1>
-              <p className={styles.heroSub}>
-                A AlphaOps cria <strong>agentes de IA que atendem, vendem e qualificam no WhatsApp 24/7</strong>,
-                automatiza os processos repetitivos e constrói os sistemas que a sua operação precisa para
-                crescer sem caos. Atendimento 100% online, no Brasil e no Canadá.
-              </p>
-              <div className={styles.heroBtns}>
-                <a href={WHATSAPP_URL} className={styles.btnPrimary} target="_blank" rel="noopener">Conversar no WhatsApp →</a>
-                <a href="#solucoes" className={styles.btnSecondary}>Ver soluções</a>
-              </div>
-              <p className={styles.heroNote}>Comece por uma conversa, sem compromisso. Você sai dela sabendo o que automatizar primeiro.</p>
+      <section className={styles.dHero} id="hero">
+        <DriftField className={styles.dDrift} />
+        <div className={styles.dHeroInner}>
+          <div className={styles.dHeroText}>
+            <h1 className={styles.dH1}><span>Coloque a IA</span> <span>para operar.</span></h1>
+            <p className={styles.dEyebrow}>Pare de fazer tudo no braço. Comece a escalar.</p>
+            <p className={styles.dSub}>
+              A AlphaOps cria agentes de IA que atendem, vendem e qualificam no WhatsApp 24/7,
+              automatiza os processos repetitivos e constrói os sistemas que a sua operação precisa
+              para crescer sem caos.
+            </p>
+            <div className={styles.dBtns}>
+              <a href={WHATSAPP_URL} className={styles.dPill} target="_blank" rel="noopener">Conversar no WhatsApp</a>
+              <a href="#solucoes" className={styles.dLink}>Ver soluções</a>
             </div>
+          </div>
+          <div className={styles.dVisual}>
+            <NeuralCloud className={styles.dCloud} />
+          </div>
+        </div>
+      </section>
 
-            <div className={styles.heroPanel}>
-              {RESULTADOS.map((r, i) => (
-                <div key={r.n} className={`${styles.statCard} ${i % 2 ? styles.statCardGold : ''}`}>
-                  <div className={styles.statNumber}>{r.n}</div>
-                  <div className={styles.statLabel}>{r.l}</div>
-                </div>
-              ))}
-            </div>
+      {/* RESULTADOS */}
+      <section className={styles.dStats} aria-label="O que o sistema entrega">
+        <div className="container">
+          <div className={styles.dStatsGrid}>
+            {RESULTADOS.map(r => (
+              <div key={r.n} className={styles.dStat}>
+                <div className={styles.dStatN}>{r.n}</div>
+                <div className={styles.dStatL}>{r.l}</div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -275,6 +278,6 @@ export default function Home() {
           <div className={styles.footerCopy}>© 2026 AlphaOps · André Oliveira</div>
         </div>
       </footer>
-    </>
+    </div>
   )
 }
